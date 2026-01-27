@@ -98,13 +98,7 @@
 >Leia o tutorial sobre <a href="Tutorial Básico do Figma.md">Figma</a>.
 
 >[!NOTE]
->Envie as atividades por e-mail para [dhs.danielsouza@gmail.com](mailto:dhs.danielsouza@gmail.com).
->
->Coloque no assunto <strong>Atividades UCD - <nome_completo></strong>
->
->Envie em anexo um arquivo zipado <em>(.zip)</em> com as atividade 1 e 2.
->
->Envie o link do projeto no <code>Figma</code>.
+> Façam a entrega das atividades nesta [discussão](https://github.com/dhDSouza/UC16_24-1N/discussions/1)
 
 ---
 
